@@ -14,8 +14,7 @@ post() {
     )
 
     for platform in ${platforms[@]}; do
-        # node ${arguments[@]} $platform
-        node $platform
+        node ${arguments[@]} $platform
     done
 }
 
