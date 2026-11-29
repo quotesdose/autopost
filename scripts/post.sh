@@ -14,8 +14,13 @@ post() {
     )
 
     for platform in ${platforms[@]}; do
-        node ${arguments[@]} $platform
+        if [[ $platform == *substack* ]]; then
+            node ${arguments[@]} ${platform}
+        else
+            node ${platform}
+        fi
     done
+
 }
 
 post
