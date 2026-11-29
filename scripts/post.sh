@@ -9,13 +9,9 @@ post() {
         "platforms/substack.js"
     )
 
-    arguments=(
-        "--use-env-proxy"
-    )
-
     for platform in ${platforms[@]}; do
         if [[ $platform == *substack* ]]; then
-            node ${arguments[@]} ${platform}
+            node --use-env-proxy ${platform}
         else
             node ${platform}
         fi
