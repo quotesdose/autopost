@@ -11,7 +11,7 @@ import tumblr from "tumblr.js"
 
     async function authenticate() {
         try {
-            console.log("[Tumblr] Authenticating...")
+            // console.log("[Tumblr] Authenticating...")
 
             client = new tumblr.Client({
                 consumer_key: config.tumblr.consumer.key,
@@ -20,7 +20,7 @@ import tumblr from "tumblr.js"
                 token_secret: config.tumblr.token.secret
             })
 
-            console.log("[Tumblr] Successfully authenticated.")
+            // console.log("[Tumblr] Successfully authenticated.")
         } catch (error) {
             console.error("[Tumblr] Authentication failed:", error)
 

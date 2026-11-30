@@ -10,12 +10,14 @@ import { BskyAgent, RichText } from "@atproto/api"
 
     async function authenticate() {
         try {
-            console.log("[Bluesky] Authenticating...")
+            // console.log("[Bluesky] Authenticating...")
+
             await agent.login({
                 identifier: config.bluesky.identifier,
                 password: config.bluesky.password
             })
-            console.log("[Bluesky] Successfully authenticated.")
+
+            // console.log("[Bluesky] Successfully authenticated.")
         } catch (error) {
             console.error("[Bluesky] Authentication failed:", error)
 

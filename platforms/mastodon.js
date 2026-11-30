@@ -8,12 +8,14 @@ import { createRestAPIClient } from "masto"
 
     async function authenticate() {
         try {
-            console.log("[Mastodon] Authenticating...")
+            // console.log("[Mastodon] Authenticating...")
+
             masto = createRestAPIClient({
                 url: config.mastodon.instance,
                 accessToken: config.mastodon.token
             })
-            console.log("[Mastodon] Successfully authenticated.")
+
+            // console.log("[Mastodon] Successfully authenticated.")
         } catch (error) {
             console.error("[Mastodon] Authentication failed:", error)
 
