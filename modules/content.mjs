@@ -14,6 +14,7 @@ const content = {
     tags: ["Quotes"].concat(
         quote.tags.map((tag) => `${tag.name.replaceAll(" ", "").replaceAll("-", "")}`)
     ),
+    collections: quote.collections.map((collection) => `${collection.name} Quotes`),
     image: new Object(),
     url: "https://quotesdose.pages.dev" + quote.permalink
 }

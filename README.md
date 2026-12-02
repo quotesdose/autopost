@@ -9,6 +9,7 @@ Share Quotes Dose content to social media automatically.
 - **[Pixelfed](https://pixelfed.social/quotesdose)** Official API
 - **[Tumblr](https://www.tumblr.com/quotesdoseon)** Official API
 - **[Substack](https://substack.com/@quotesdose)** Private API
+- **[Pinterest](https://www.pinterest.com/quotesdoseon)** Official API
 
 More platforms are coming in future commits.
 
@@ -45,13 +46,15 @@ TUMBLR_CONSUMER_SECRET=YOUR_CONSUMER_SECRET
 TUMBLR_TOKEN_KEY=YOUR_TOKEN_KEY
 TUMBLR_TOKEN_SECRET=YOUR_TOKEN_SECRET
 SUBSTACK_COOKIE_SID=YOUR_COOKIE_SID
+PINTEREST_TOKEN=YOUR_TOKEN
 ```
 
 - Get `BLUESKY_PASSWORD` from your [Bluesky app passwords page](https://bsky.app/settings/app-passwords).
 - Get `MASTODON_TOKEN` from your [Mastodon applications page](https://mastodon.social/settings/applications).
 - Get `PIXELFED_TOKEN` from your [Pixelfed applications page](https://pixelfed.social/settings/applications).
-- Get `TUMBLR_*` from your [Tumblr applications page](https://www.tumblr.com/oauth/apps)
+- Get `TUMBLR_*` from your [Tumblr applications page](https://www.tumblr.com/oauth/apps).
 - Get `SUBSTACK_COOKIE_SID` from your DevTools opened on [Substack website](https://substack.com): Application > Cookies > `https://substack.com` > `substack.sid`.
+- Get `PINTEREST_TOKEN` from the [Pinterest developer platform](https://developers.pinterest.com).
 
 Take a look at `modules/config.mjs` as well, and adjust anything you want.
 

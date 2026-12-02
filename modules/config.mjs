@@ -35,5 +35,9 @@ export default {
             sid: process.env.SUBSTACK_COOKIE_SID,
             expires: "2027-02-21T15:06:05.101Z"
         }
+    },
+    pinterest: {
+        token: process.env.PINTEREST_TOKEN,
+        expires: "2027-01-01T19:41:37.000Z"
     }
 }
