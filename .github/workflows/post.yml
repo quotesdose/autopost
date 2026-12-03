@@ -22,6 +22,7 @@ jobs:
             TUMBLR_TOKEN_KEY: ${{ secrets.TUMBLR_TOKEN_KEY }}
             TUMBLR_TOKEN_SECRET: ${{ secrets.TUMBLR_TOKEN_SECRET }}
             SUBSTACK_COOKIE_SID: ${{ secrets.SUBSTACK_COOKIE_SID }}
+            PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
         steps:
             - name: Checkout repository
               uses: actions/checkout@v7

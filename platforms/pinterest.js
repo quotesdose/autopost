@@ -23,8 +23,6 @@ import content from "../modules/content.mjs"
 
         const boards = await boardsResponse.json()
 
-        console.log("Boards", boards)
-
         if (Array.isArray(boards.items) && boards.items.length > 0) {
             for (const { id, name } of boards.items) {
                 if (name === collection) {
@@ -43,8 +41,6 @@ import content from "../modules/content.mjs"
 
                     const board = await boardResponse.json()
 
-                    console.log("Board:", board)
-
                     boardId = board.id
                 }
             }
@@ -61,8 +57,6 @@ import content from "../modules/content.mjs"
             })
 
             const board = await boardResponse.json()
-
-            console.log("Board:", board)
 
             boardId = board.id
         }
@@ -91,8 +85,6 @@ import content from "../modules/content.mjs"
         })
 
         const pin = await pinResponse.json()
-
-        console.log("Pin:", pin)
 
         console.log("[Pinterest] Post created:", `https://www.pinterest.com/pin/${pin.id}`)
     } catch (error) {
