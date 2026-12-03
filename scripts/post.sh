@@ -6,8 +6,8 @@ post() {
         "platforms/mastodon.js"
         "platforms/pixelfed.js"
         "platforms/tumblr.js"
-        "platforms/pinterest.js"
         "platforms/substack.js"
+        "platforms/pinterest.js"
     )
 
     for platform in ${platforms[@]}; do
