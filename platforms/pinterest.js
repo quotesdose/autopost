@@ -11,6 +11,8 @@ import content from "../modules/content.mjs"
     const url = content.url
 
     try {
+        let boardId = new String()
+
         const boardsResponse = await fetch("https://api.pinterest.com/v5/boards", {
             method: "GET",
             headers: {
@@ -21,9 +23,7 @@ import content from "../modules/content.mjs"
 
         const boards = await boardsResponse.json()
 
-        let boardId = new String()
-
-        if (boards.items.length > 0) {
+        if (Array.isArray(boards.items) && boards.items.length > 0) {
             for (const { id, name } of boards.items) {
                 if (name === collection) {
                     boardId = id
