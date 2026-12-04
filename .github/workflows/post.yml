@@ -12,8 +12,6 @@ jobs:
     post:
         runs-on: ubuntu-latest
         env:
-            HTTP_PROXY: http://${{ secrets.PROXY }}
-            HTTPS_PROXY: http://${{ secrets.PROXY }}
             BLUESKY_PASSWORD: ${{ secrets.BLUESKY_PASSWORD }}
             MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
             PIXELFED_TOKEN: ${{ secrets.PIXELFED_TOKEN }}
@@ -39,4 +37,7 @@ jobs:
               run: npm run clean
 
             - name: Post content
+              env:
+                  HTTP_PROXY: http://${{ secrets.PROXY }}
+                  HTTPS_PROXY: http://${{ secrets.PROXY }}
               run: npm run post
