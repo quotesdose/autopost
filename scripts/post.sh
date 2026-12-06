@@ -12,6 +12,7 @@ post() {
 
     for platform in ${platforms[@]}; do
         if [[ $platform == *substack* ]]; then
+            bash scripts/proxy.sh
             node --use-env-proxy ${platform}
         else
             node ${platform}
