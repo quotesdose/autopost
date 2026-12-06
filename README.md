@@ -69,5 +69,4 @@ Run `npm run post` and check your socials to confirm everything worked.
 1. Update `.github/workflows/post.yml` to match your publishing schedule.
 2. Create a GitHub repository.
 3. Add your `.env` values in Settings > Secrets and variables > Actions.
-4. If you're posting to Substack, set a `PROXY` secret with your HTTP proxy in the format `host:port`. GitHub Actions workflow IPs may be blocked by Cloudflare, so a proxy is required.
-5. Push your code.
+4. Push your code.

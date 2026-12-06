@@ -37,7 +37,4 @@ jobs:
               run: npm run clean
 
             - name: Post content
-              env:
-                  HTTP_PROXY: http://${{ secrets.PROXY }}
-                  HTTPS_PROXY: http://${{ secrets.PROXY }}
               run: npm run post
