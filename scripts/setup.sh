@@ -11,21 +11,26 @@ setup() {
             echo "Node is not installed"
             exit 1
         fi
-    }
 
-    dependencies() {
-        if [[ ! -d node_modules ]]; then
-            read -r -p "Dependencies not found. Install them? [Y/N] " answer
-            case "$answer" in
-                [Yy])
-                    npm install
-                    ;;
-                *)
-                    exit 1
-                    ;;
-            esac
+        if ! command -v jq >/dev/null 2>&1; then
+            echo "jq is not installed"
+            exit 1
         fi
     }
+
+    # dependencies() {
+    #     if [[ ! -d node_modules ]]; then
+    #         read -r -p "Dependencies not found. Install them? [Y/N] " answer
+    #         case "$answer" in
+    #             [Yy])
+    #                 npm install
+    #                 ;;
+    #             *)
+    #                 exit 1
+    #                 ;;
+    #         esac
+    #     fi
+    # }
 
     hooks() {
         if [[ -d ".git" ]]; then
@@ -71,7 +76,7 @@ setup() {
     }
 
     checkpoint
-    dependencies
+    # dependencies
     hooks
     credentials
     echo

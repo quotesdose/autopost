@@ -17,6 +17,7 @@
     },
     "scripts": {
         "setup": "scripts/setup.sh",
+        "install": "scripts/install.sh",
         "clean": "scripts/clean.sh",
         "format": "scripts/format.sh",
         "proxy": "scripts/proxy.sh",

@@ -30,8 +30,8 @@ jobs:
               with:
                   node-version: 24
 
-            - name: Install dev dependencies
-              run: npm ci
+            - name: Install dependencies
+              run: npm run install
 
             - name: Clean before post
               run: npm run clean

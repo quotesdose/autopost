@@ -20,6 +20,7 @@ More platforms are coming in future commits.
 - **[Node.js](https://nodejs.org/en)** 24.x or later
 - **[npm](https://npmjs.com)** 11.x or later
 - **[cURL](https://curl.se)** 8.x or later
+- **[jq](https://jqlang.org)** 1.7.x or later
 
 ### Installation
 
