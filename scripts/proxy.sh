@@ -15,7 +15,9 @@ proxy() {
 
         if [[
             ${isp} != *Google* &&
-            ${isp} != *Microsoft*
+            ${isp} != *Microsoft* &&
+            ${isp} != *Alibaba* &&
+            ${isp} != *Amazon*
         ]]; then
             proxy="${protocol}://${ip}:${port}"
 
