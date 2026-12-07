@@ -1,9 +1,9 @@
 #!/bin/env bash
 
-install() {
+ci() {
     npm ci
     sudo apt-get update
     sudo apt-get install -y jq
 }
 
-install
+ci
