@@ -17,7 +17,8 @@ proxy() {
             ${isp} != *Google* &&
             ${isp} != *Microsoft* &&
             ${isp} != *Alibaba* &&
-            ${isp} != *Amazon*
+            ${isp} != *Amazon* &&
+            ${country} != *Cameroon*
         ]]; then
             proxy="${protocol}://${ip}:${port}"
 
