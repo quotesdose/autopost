@@ -2,8 +2,8 @@
 
 ci() {
     npm ci
-    sudo apt-get update
-    sudo apt-get install -y jq
+    # sudo apt-get update
+    # sudo apt-get install -y jq
 }
 
 ci

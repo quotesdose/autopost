@@ -19,7 +19,7 @@ jobs:
             TUMBLR_CONSUMER_SECRET: ${{ secrets.TUMBLR_CONSUMER_SECRET }}
             TUMBLR_TOKEN_KEY: ${{ secrets.TUMBLR_TOKEN_KEY }}
             TUMBLR_TOKEN_SECRET: ${{ secrets.TUMBLR_TOKEN_SECRET }}
-            SUBSTACK_COOKIE_SID: ${{ secrets.SUBSTACK_COOKIE_SID }}
+            # SUBSTACK_COOKIE_SID: ${{ secrets.SUBSTACK_COOKIE_SID }}
             PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
         steps:
             - name: Checkout repository

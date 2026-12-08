@@ -8,10 +8,13 @@ Share Quotes Dose content to social media automatically.
 - **[Mastodon](https://mastodon.social/@quotesdose)** Official API
 - **[Pixelfed](https://pixelfed.social/quotesdose)** Official API
 - **[Tumblr](https://www.tumblr.com/quotesdoseon)** Official API
-- **[Substack](https://substack.com/@quotesdose)** Private API
 - **[Pinterest](https://www.pinterest.com/quotesdoseon)** Official API
 
 More platforms are coming in future commits.
+
+## Dropped platforms
+
+- **[Substack](https://substack.com/@quotesdose)** Private API. Dropped because Cloudflare challenges block HTTP requests in CI. It works locally, but deployment would require a fresh unique proxy.
 
 ## Getting Started
 
